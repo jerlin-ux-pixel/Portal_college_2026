@@ -54,6 +54,7 @@ const StudentSchema = new mongoose.Schema({
   VIII_SEM: Number,
   IV_YEAR: Number,
   BACKLOG: Number,
+  
 });
 
 module.exports = mongoose.model("Student", StudentSchema);
